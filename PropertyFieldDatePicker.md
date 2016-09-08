@@ -2,7 +2,7 @@
 
 This sample shows how to include a DatePicker custom field in your client side web part for SPFx:
 
-![PropertyFieldDatePicker](./assets/PropertyFieldDatePicker.gif)
+![PropertyFieldDatePicker](../assets/PropertyFieldDatePicker.gif)
 
 ### How to use this custom field in your project
 
