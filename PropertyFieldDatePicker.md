@@ -2,7 +2,7 @@ This sample shows how to include a DatePicker custom field in your client side w
 
 ![PropertyFieldDatePicker](../blob/master/assets/PropertyFieldDatePicker.gif)
 
-### How to use this custom field in your project
+## How to use this custom field in your project
 
 To use this custom field in your solution, follow these steps :
 
@@ -59,7 +59,7 @@ in the following line with the right localization module's name of your solution
 import * as strings from 'customFieldsWebPartStrings';
 ```
 
-### About the PropertyFieldDatePicker properties
+## About the PropertyFieldDatePicker properties
 
 With the PropertyFieldDatePicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the DatePicker control
@@ -99,7 +99,7 @@ If you want to define a specific Date format, you can define the formatDate func
     };
 ```
 
-### Known limitations
+## Known limitations
 
 This custom field has the following limitations :
 * In Non-Reactive mode, the 'Apply' button of the web part properties is not automatically enabled when you're selecting a new date
