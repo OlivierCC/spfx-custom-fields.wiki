@@ -1,4 +1,9 @@
+# SPFx custom fields samples
 
+> Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production enviornments.
+
+These samples show how to implement custom fields with the new SharePoint Framework (SPFx). This sample
+includes an implementation of **PropertyFieldDatePicker**, **PropertyFieldPeoplePicker** and **PropertyFieldSPListPicker** controls,based on the Office UI Fabric framework and React.
 
 # Build and run this sample in the SharePoint workbench
 
