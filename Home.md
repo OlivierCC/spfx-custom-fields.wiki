@@ -8,8 +8,8 @@ include an implementation of **PropertyFieldDatePicker**, **PropertyFieldPeopleP
 
 Custom Field | Description |  Overview
 ------------ | ----------- | -----------
-[PropertyFieldDatePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDatePicker) | Content from cell 2
-PropertyFieldPeoplePicker | Content from cell 2
+[PropertyFieldDatePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDatePicker) | Custom field to select a Date with a mini-calendar based on the Office UI Fabric DatePicker control.
+[PropertyFieldPeoplePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPeoplePicker)| Custom field to select users from the SharePoint users database with a search field. Start to enter a lastname or a firstname, and pick a user
 PropertyFieldSPListPicker | Content from cell 2
 
 
