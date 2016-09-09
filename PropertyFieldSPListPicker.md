@@ -71,3 +71,4 @@ With the PropertyFieldSPListPicker you can define the following properties:
 
 This custom field has the following limitations :
 * In Non-Reactive mode, the 'Apply' button of the web part properties is not automatically enabled when you're selecting a new value
+* While loading lists, the dropdown control is empty and there are no messages
