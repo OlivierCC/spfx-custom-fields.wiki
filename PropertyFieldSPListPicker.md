@@ -60,6 +60,9 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 
 With the PropertyFieldSPListPicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the SPListPicker control
+* **selectedList** (optional): Defines the selected list by default
+* **baseTemplate** (optional): Defines the type of list to select (for example to filter only on document libraries, picture librairies, etc.). You must enter the kind number, for example 109 for picture libs. You can find a complete list of BaseTemplates here : https://msdn.microsoft.com/fr-fr/library/microsoft.sharepoint.splisttemplatetype.aspx
+* **orderBy** (optional):    
 * **context** (mandatory): Defines the webpart context, you should use this.context
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
