@@ -66,7 +66,7 @@ in the following line with the right localization module's name of your solution
 import * as strings from 'customFieldsWebPartStrings';
 ```
 
-### About the PropertyFieldDatePicker properties
+### About the PropertyFieldPeoplePicker properties
 
 With the PropertyFieldDatePicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the PeoplePicker control
