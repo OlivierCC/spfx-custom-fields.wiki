@@ -1,6 +1,6 @@
 This sample shows how to include a SharePoint List Picker custom field in your client side web part for SPFx:
 
-![PropertyFieldSPListPicker](./assets/PropertyFieldSPListPicker.gif)
+![PropertyFieldSPListPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldSPListPicker.gif)
 
 ## How to use this custom field in your project
 
