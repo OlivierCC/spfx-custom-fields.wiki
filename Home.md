@@ -11,6 +11,7 @@ Custom Field | Description |  Overview
 [PropertyFieldDatePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDatePicker) | Custom field to select a Date with a mini-calendar based on the Office UI Fabric DatePicker control.
 [PropertyFieldPeoplePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPeoplePicker)| Custom field to select users from the SharePoint users database with a search field. Start to enter a lastname or a firstname, and pick a user
 [PropertyFieldSPListPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPListPicker)| Custom field to select a list from the current SharePoint web site. 
+PropertyFieldSPListMultiplePicker | Under development
 
 
 # Build and run this sample in the SharePoint workbench
