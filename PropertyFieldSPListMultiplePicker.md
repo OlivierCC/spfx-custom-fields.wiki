@@ -18,7 +18,7 @@ import { PropertyFieldSPListMultiplePicker } from './controls/PropertyFieldSPLis
 this.onPropertyChange = this.onPropertyChange.bind(this);
 ```
 
-4) Create a new property for your web part normally as a collection of IPropertyFieldPeople.
+4) Create a new property for your web part normally as a collection of string.
 For this example, the property is called 'listCollection':
 ```javascript
 export interface ICustomFieldsWebPartWebPartProps {
