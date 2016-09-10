@@ -80,6 +80,6 @@ With the PropertyFieldDatePicker you can define the following properties:
 This custom field has the following limitations :
 * In Non-Reactive mode, the 'Apply' button of the web part properties is not automatically enabled when you're selecting people
 * It manages only users, not security groups, distribution lists, etc.
-* The component will return only firstName, jobTitle, login, email and initials. No other fields as ID, picture url, sipaddress, etc.
+* The component will return only firstName, jobTitle, login, email, initials and image url. No other fields as ID, sipaddress, etc.
 * You always need to select a user from the suggestions, you can not only enter a textual value
 * The suggested contacts appears only when you're entering more than 3 letters
