@@ -19,7 +19,7 @@ this.onPropertyChange = this.onPropertyChange.bind(this);
 ```
 
 4) Create a new property for your web part normally as a collection of IPropertyFieldPeople.
-For this example, the property is called 'people':
+For this example, the property is called 'list':
 ```javascript
 export interface ICustomFieldsWebPartWebPartProps {
   list: string;
