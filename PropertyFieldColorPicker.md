@@ -40,7 +40,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
               groupName: strings.BasicGroupName,
               groupFields: [
                 PropertyFieldColorPicker('color', {
-                  label: strings.SPListFieldLabel,
+                  label: strings.ColorFieldLabel,
                   initialColor: this.properties.color,
                   onPropertyChange: this.onPropertyChange
                 })
