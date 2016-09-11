@@ -14,6 +14,8 @@ Custom Field | Description |  Overview
 [PropertyFieldSPListPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPListPicker)| Custom field to select a list from the current SharePoint web site.   | ![PropertyFieldSPListPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewSPListPicker.png)
 [PropertyFieldSPListMultiplePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPListMultiplePicker)| Custom field to select multiple lists from the current SharePoint web site.   | ![PropertyFieldSPListPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewSPListMultiplePicker.png)
 [PropertyFieldSPFolderPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPFolderPicker)|  Custom field to select a folder from the current SharePoint web site.  | ![PropertyFieldSPFolderPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewSPFolderPicker.png)
+[PropertyFieldPassword](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPassword)|  Custom field to select a password.  | ![PropertyFieldPassword](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewPassword.png)
+
 
 # Build and run this sample in the SharePoint workbench
 
