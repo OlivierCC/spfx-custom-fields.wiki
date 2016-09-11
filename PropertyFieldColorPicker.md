@@ -55,7 +55,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 ### About the PropertyFieldColorPicker properties
 
 With the PropertyFieldSPListPicker you can define the following properties:
-* **label** (mandatory): Defines the label displayed on top of the SPListPicker control
+* **label** (mandatory): Defines the label displayed on top of the control
 * **initialColor** (optional): Defines the selected color by default
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
