@@ -62,7 +62,7 @@ import * as strings from 'customFieldsWebPartStrings';
 
 ## About the PropertyFieldSPFolderPickerproperties
 
-With the PropertyFieldDatePicker you can define the following properties:
+With the PropertyFieldSPFolderPicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the DatePicker control
 * **initialFolder** (optional): Defines the default selected folder of the control. You should use the value of the mapped property of the WP property bag
 * **baseFolder** (optional): Defines the root folder for the control. By default, the root folder is the current web site folder. You can change this value to restrict the folder picker experience only on a specified folders hierarchy
