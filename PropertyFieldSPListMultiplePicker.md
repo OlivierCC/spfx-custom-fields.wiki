@@ -26,7 +26,7 @@ export interface ICustomFieldsWebPartWebPartProps {
 }
 ```
 
-5) Add a PropertyFieldDatePicker in your Web Part properties to map on this property:
+5) Add a PropertyFieldSPListMultiplePicker in your Web Part properties to map on this property:
 ```javascript
 protected get propertyPaneSettings(): IPropertyPaneSettings {
     return {
@@ -56,9 +56,9 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
     };
 ```
 
-### About the PropertyFieldSPListPicker properties
+### About the PropertyFieldSPListMultiplePicker properties
 
-With the PropertyFieldSPListPicker you can define the following properties:
+With the PropertyFieldSPListMultiplePicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the SPListPicker control
 * **selectedLists** (optional): Defines the selected lists by default
 * **includeHidden** (optional): Defines if you want be able to select hidden lists or not
