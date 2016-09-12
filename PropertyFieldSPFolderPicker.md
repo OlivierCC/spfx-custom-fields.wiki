@@ -19,7 +19,7 @@ this.onPropertyChange = this.onPropertyChange.bind(this);
 ```
 4) Create a new property for your web part normally of type string. For this example, the property is called 'folder'
 
-5) Add a PropertyFieldDatePicker in your Web Part properties to map on this property:
+5) Add a PropertyFieldSPFolderPicker in your Web Part properties to map on this property:
 ```javascript
 protected get propertyPaneSettings(): IPropertyPaneSettings {
     return {
