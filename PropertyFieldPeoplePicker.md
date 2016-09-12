@@ -2,7 +2,7 @@ This sample shows how to include a PeoplePicker custom field in your client side
 
 ![PropertyFieldPeoplePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldPeoplePicker.gif)
 
-### How to use this custom field in your project
+## How to use this custom field in your project
 
 To use this custom field in your solution, follow these steps :
 
@@ -28,7 +28,7 @@ export interface ICustomFieldsWebPartWebPartProps {
 }
 ```
 
-5) Add a PropertyFieldDatePicker in your Web Part properties to map on this property:
+5) Add a PropertyFieldPeoplePicker in your Web Part properties to map on this property:
 ```javascript
 protected get propertyPaneSettings(): IPropertyPaneSettings {
     return {
@@ -66,7 +66,7 @@ in the following line with the right localization module's name of your solution
 import * as strings from 'customFieldsWebPartStrings';
 ```
 
-### About the PropertyFieldPeoplePicker properties
+## About the PropertyFieldPeoplePicker properties
 
 With the PropertyFieldPeoplePicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the PeoplePicker control
@@ -75,7 +75,7 @@ With the PropertyFieldPeoplePicker you can define the following properties:
 * **initialData** (optional): Defines the default values of the control. You should use the value of the mapped property of the WP property bag
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
-### Known limitations
+## Known limitations
 
 This custom field has the following limitations :
 * In Non-Reactive mode, the 'Apply' button of the web part properties is not automatically enabled when you're selecting people
