@@ -26,7 +26,7 @@ export interface ICustomFieldsWebPartWebPartProps {
 }
 ```
 
-5) Add a PropertyFieldColorPicker in your Web Part properties to map on this property:
+5) Add a PropertyFieldPassword in your Web Part properties to map on this property:
 ```javascript
 protected get propertyPaneSettings(): IPropertyPaneSettings {
     return {
