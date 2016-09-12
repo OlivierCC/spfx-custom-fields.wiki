@@ -60,7 +60,7 @@ in the following line with the right localization module's name of your solution
 import * as strings from 'customFieldsWebPartStrings';
 ```
 
-## About the PropertyFieldSPFolderPickerproperties
+## About the PropertyFieldSPFolderPicker properties
 
 With the PropertyFieldSPFolderPicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the control
