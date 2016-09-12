@@ -68,7 +68,7 @@ import * as strings from 'customFieldsWebPartStrings';
 
 ### About the PropertyFieldPeoplePicker properties
 
-With the PropertyFieldDatePicker you can define the following properties:
+With the PropertyFieldPeoplePicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the PeoplePicker control
 * **allowDuplicate** (optional): Defines if the component accepts to add the same user several times
 * **context** (mandatory): Defines the webpart context, you should use this.context
