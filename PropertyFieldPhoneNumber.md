@@ -55,7 +55,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 
 ### About the PropertyFieldPhoneNumber properties
 
-With the PropertyFieldPassword you can define the following properties:
+With the PropertyFieldPhoneNumber you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
 * **initialValue** (optional): Defines the selected password by default
 * **phoneNumberFormat** (mandatory): Defines the phone number format with a choice of different countries specific formats. 
