@@ -58,7 +58,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 With the PropertyFieldPassword you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
 * **initialValue** (optional): Defines the selected password by default
-* ** phoneNumberFormat** (mandatory): Defines the format 
+* **phoneNumberFormat** (mandatory): Defines the phone number format with a choice of different countries specific formats. 
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
 ### Known limitations
