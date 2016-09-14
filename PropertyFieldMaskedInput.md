@@ -60,10 +60,23 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 With the PropertyFieldMaskedInput you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
 * **initialValue** (optional): Defines the selected value by default
-* **pattern** (mandatory):
-* **placeholder** (mandatory):
-* **maxLength** (mandatory): 
+* **pattern** (mandatory): Defines the regexp expression to match (see examples of pattern bellow)
+* **placeholder** (mandatory): Defines the pattern to show in input control
+* **maxLength** (mandatory): Defines the default placeholder length
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
+
+### RegExp Pattern samples
+
+//Zip code
+placeholder="XXXXX" pattern="\d{5}"
+//Credit Card number
+placeholder="XXXX XXXX XXXX XXXX" pattern="\d{4} \d{4} \d{4} \d{4}"
+//Credit Card expiration
+placeholder="MM/YY" pattern="(1[0-2]|0[1-9])\/\d\d"
+//Canadian Zip Code
+placeholder="XXX XXX" pattern="\w\d\w \d\w\d"
+//Phone
+placeholder="(XXX) XXX-XXXX" pattern="\(\d{3}\) \d{3}\-\d{4}"
 
 ### Known limitations
 
