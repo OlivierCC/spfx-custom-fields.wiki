@@ -59,7 +59,10 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 
 With the PropertyFieldMaskedInput you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
-* **initialValue** (optional): Defines the selected password by default
+* **initialValue** (optional): Defines the selected value by default
+* **pattern** (mandatory):
+* **placeholder** (mandatory):
+* **maxLength** (mandatory): 
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
 ### Known limitations
