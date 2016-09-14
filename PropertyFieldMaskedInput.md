@@ -67,6 +67,7 @@ With the PropertyFieldMaskedInput you can define the following properties:
 
 ### RegExp Pattern samples
 
+```javascript
 //Zip code
 placeholder="XXXXX" pattern="\d{5}"
 //Credit Card number
@@ -77,7 +78,7 @@ placeholder="MM/YY" pattern="(1[0-2]|0[1-9])\/\d\d"
 placeholder="XXX XXX" pattern="\w\d\w \d\w\d"
 //Phone
 placeholder="(XXX) XXX-XXXX" pattern="\(\d{3}\) \d{3}\-\d{4}"
-
+```
 ### Known limitations
 
 This custom field has the following limitations :
