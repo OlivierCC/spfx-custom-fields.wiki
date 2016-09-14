@@ -15,6 +15,8 @@ Custom Field | Description |  Overview
 [PropertyFieldSPListMultiplePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPListMultiplePicker)| Custom field to select multiple lists from the current SharePoint web site.   | ![PropertyFieldSPListPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewSPListMultiplePicker.png)
 [PropertyFieldSPFolderPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPFolderPicker)|  Custom field to select a folder from the current SharePoint web site.  | ![PropertyFieldSPFolderPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewSPFolderPicker.png)
 [PropertyFieldPassword](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPassword)|  Custom field to select a password.  | ![PropertyFieldPassword](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewPassword.png)
+[PropertyFieldPhoneNumber](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPhoneNumber)|  Custom field to select a phone number with a masked control based on phone numbers international formats. | ![PropertyFieldPhoneNumber](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewPhoneNumber.png)
+[PropertyFieldMaskedInput](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldMaskedInput)| Custom field to add a text input with a specified masked based on regexp. | ![PropertyFieldMaskedInput](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewMaskedInput.png)
 
 
 # Build and run this sample in the SharePoint workbench
