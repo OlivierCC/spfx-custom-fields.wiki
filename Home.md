@@ -25,6 +25,7 @@ Custom Field | Description |  Overview
 [PropertyFieldPassword](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPassword)|  Custom field to select a password.  | ![PropertyFieldPassword](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewPassword.png)
 [PropertyFieldPhoneNumber](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPhoneNumber)|  Custom field to select a phone number with a masked control based on phone numbers international formats. | ![PropertyFieldPhoneNumber](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewPhoneNumber.png)
 [PropertyFieldMaskedInput](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldMaskedInput)| Custom field to add a text input with a specified masked based on regexp. | ![PropertyFieldMaskedInput](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewMaskedInput.png)
+[PropertyFieldMapPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldMapPicker)| Custom field to add a gps localisation with map preview. | ![PropertyFieldMapPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewMapPicker.png)
 
 
 # Build and run this sample in the SharePoint workbench
