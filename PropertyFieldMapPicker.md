@@ -39,9 +39,10 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
             {
               groupName: strings.BasicGroupName,
               groupFields: [
-                PropertyFieldPassword('password', {
-                  label: strings.PasswordFieldLabel,
-                  initialValue: this.properties.password,
+                PropertyFieldMapPicker('geolocation', {
+                  label: strings.GeoLocationFieldLabel,
+                  longitude: this.properties.geolocation != null ? this.properties.geolocation.substr(0, this.properties.geolocation.indexOf(",")) : '0',
+                  latitude: this.properties.geolocation != null ? this.properties.geolocation.substr(this.properties.geolocation.indexOf(",") + 1, this.properties.geolocation.length - this.properties.geolocation.indexOf(",")) : '0',
                   onPropertyChange: this.onPropertyChange
                 })
               ]
