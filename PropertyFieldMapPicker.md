@@ -1,4 +1,4 @@
-This sample shows how to include a Map Picker custom field in your client side web part for SPFx:
+This sample shows how to include a Map Picker custom field in your client side web part for SPFx. With this field, you can edit a point with a longitude and a latittude input control. You can also Click on a globe button to get the current user location. You can also preview the selected location with a map preview provided by Bing Map.
 
 ![PropertyFieldMapPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldMapPicker.gif)
 
@@ -57,8 +57,8 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 
 With the PropertyFieldMapPicker you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
-* **longitude** (optional): Defines the selected password by default
-* **latitude** (optional): Defines the selected password by default
+* **longitude** (optional): Defines the selected longitude by default
+* **latitude** (optional): Defines the selected latitude by default
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
 ### Known limitations
