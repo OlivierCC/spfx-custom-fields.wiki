@@ -39,7 +39,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
             {
               groupName: strings.BasicGroupName,
               groupFields: [
-                PropertyFieldFontPicker('fontSize', {
+                PropertyFieldFontSizePicker('fontSize', {
                   label: strings.FontFieldLabel,
                   usePixels: true,
                   preview: true,
