@@ -75,3 +75,4 @@ With the PropertyFieldDocumentPicker you can define the following properties:
 
 This custom field has the following limitations :
 * In Non-Reactive mode, the 'Apply' button of the web part properties is not automatically enabled when you're selecting a new value
+* You can only use one field of this kind or you will have a selection issue (fix in progress)
