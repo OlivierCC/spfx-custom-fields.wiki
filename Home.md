@@ -2,10 +2,10 @@
 
 > Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production enviornments.
 
-This example is a kit of **15 + components** to customize SPFx web parts custom fields, to make the optimal experience to edit your Web parts.
+This example is a kit of **16 + components** to customize SPFx web parts custom fields, to make the optimal experience to edit your Web parts.
 
 These samples show how to implement custom fields with the new SharePoint Framework (SPFx). These samples
-include an implementation of **PropertyFieldDatePicker**, **PropertyFieldPicturePicker**, **PropertyFieldDocumentPicker**,**PropertyFieldPeoplePicker**, **PropertyFieldColorPicker**, **PropertyFieldFontPicker**, **PropertyFieldFontSizePicker**, **PropertyFieldIconPicker**,  **PropertyFieldSPListPicker**, **PropertyFieldSPListMultiplePicker**, **PropertyFieldSPFolderPicker**, **PropertyFieldPhoneNumber**, **PropertyFieldMaskedInput**, **PropertyFieldMapPicker** controls, based on the Office UI Fabric framework and React. You can use these custom fields to your own client side web parts. 
+include an implementation of **PropertyFieldDatePicker**, **PropertyFieldPicturePicker**, **PropertyFieldDocumentPicker**,**PropertyFieldPeoplePicker**, **PropertyFieldColorPicker**, **PropertyFieldFontPicker**, **PropertyFieldFontSizePicker**, **PropertyFieldIconPicker**, **PropertyFieldDisplayMode**,  **PropertyFieldSPListPicker**, **PropertyFieldSPListMultiplePicker**, **PropertyFieldSPFolderPicker**, **PropertyFieldPhoneNumber**, **PropertyFieldMaskedInput**, **PropertyFieldMapPicker** controls, based on the Office UI Fabric framework and React. You can use these custom fields to your own client side web parts. 
 
 # Overview
 
@@ -23,6 +23,7 @@ Custom Field | Description |  Overview
 [PropertyFieldFontPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldFontPicker)| Custom field to select a Font with a visual dropdown box and fonts preview  | ![PropertyFieldFontPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewFontPicker.png)
 [PropertyFieldFontSizePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldFontSizePicker)| Custom field to select a Font size with size preview as drop down  | ![PropertyFieldFontSizePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewFontSizePicker.png)
 [PropertyFieldIconPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldIconPicker)| Custom field to select an Icon style in the Office UI Fabric icons list | ![PropertyFieldIconPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewIconPicker.png)
+[PropertyFieldDisplayMode](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDisplayMode)| Custom field to select a list display mode (list or tiles) | ![PropertyFieldDisplayMode](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewDisplayMode.png)
 [PropertyFieldPeoplePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPeoplePicker)| Custom field to select users from the SharePoint users database with a search field. Start to enter a lastname or a firstname, and pick a user  | ![PropertyFieldPeoplePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewPeoplePicker.png)
 [PropertyFieldPicturePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPicturePicker)| Custom field to select a picture thanks to a SharePoint visual browser | ![PropertyFieldPicturePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewPicturePicker.png)
 [PropertyFieldDocumentPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDocumentPicker)| Custom field to select a document (docx, pptx, pdf, etc.) thanks to a SharePoint visual browser. | ![PropertyFieldDocumentPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewDocumentPicker.png)
