@@ -1,4 +1,4 @@
-This sample shows how to include a Icon Picker custom field in your client side web part for SPFx:
+This sample shows how to include a Icon Picker custom field in your client side web part for SPFx. This control uses the complete collection of Office UI Fabric icons styles available at http://dev.office.com/fabric/styles#icons.
 
 ![PropertyFieldIconPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldIconPicker.gif)
 
