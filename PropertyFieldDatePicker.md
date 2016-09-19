@@ -103,5 +103,4 @@ If you want to define a specific Date format, you can define the formatDate func
 
 This custom field has the following limitations :
 * In Non-Reactive mode, the 'Apply' button of the web part properties is not automatically enabled when you're selecting a new date
-* It manages only date, and not the time also
 
