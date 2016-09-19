@@ -2,6 +2,7 @@
 
 Date | Description |  Owner
 ------------ | ----------- | -----------
+09-19-2016  | Date Time custom field added | @OlivierC
 09-18-2016  | Display Mode custom field added | @OlivierC
 09-18-2016  | Document Picker field added | @OlivierC
 09-17-2016  | Icon Picker field added | @OlivierC
