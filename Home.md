@@ -2,10 +2,10 @@
 
 > Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production enviornments.
 
-This example is a kit of **16 + components** to customize SPFx web parts custom fields, to make the optimal experience to edit your Web parts.
+This example is a kit of **17 + components** to customize SPFx web parts custom fields, to make the optimal experience to edit your Web parts.
 
 These samples show how to implement custom fields with the new SharePoint Framework (SPFx). These samples
-include an implementation of **PropertyFieldDatePicker**, **PropertyFieldPicturePicker**, **PropertyFieldDocumentPicker**,**PropertyFieldPeoplePicker**, **PropertyFieldColorPicker**, **PropertyFieldFontPicker**, **PropertyFieldFontSizePicker**, **PropertyFieldIconPicker**, **PropertyFieldDisplayMode**,  **PropertyFieldSPListPicker**, **PropertyFieldSPListMultiplePicker**, **PropertyFieldSPFolderPicker**, **PropertyFieldPhoneNumber**, **PropertyFieldMaskedInput**, **PropertyFieldMapPicker** controls, based on the Office UI Fabric framework and React. You can use these custom fields to your own client side web parts. 
+include an implementation of **PropertyFieldDatePicker**, **PropertyFieldDateTimePicker**, **PropertyFieldPicturePicker**, **PropertyFieldDocumentPicker**,**PropertyFieldPeoplePicker**, **PropertyFieldColorPicker**, **PropertyFieldFontPicker**, **PropertyFieldFontSizePicker**, **PropertyFieldIconPicker**, **PropertyFieldDisplayMode**,  **PropertyFieldSPListPicker**, **PropertyFieldSPListMultiplePicker**, **PropertyFieldSPFolderPicker**, **PropertyFieldPhoneNumber**, **PropertyFieldMaskedInput**, **PropertyFieldMapPicker** controls, based on the Office UI Fabric framework and React. You can use these custom fields to your own client side web parts. 
 
 # Overview
 
@@ -19,6 +19,7 @@ all these custom fields and you can click on the custom field name to consult th
 Custom Field | Description |  Overview
 ------------ | ----------- | -----------
 [PropertyFieldDatePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDatePicker) | Custom field to select a Date with a mini-calendar based on the Office UI Fabric DatePicker control | ![PropertyFieldDatePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewDatePicker.png)
+[PropertyFieldDateTimePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDateTimePicker) | Custom field to select a Date Time with a mini-calendar based on the Office UI Fabric DatePicker control | ![PropertyFieldDateTimePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewDateTimePicker.png)
 [PropertyFieldColorPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldColorPicker)| Custom field to select a Color with a visual RGB editor based on the Office UI Fabric ColorPicker control  | ![PropertyFieldPeoplePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewColorPicker.png)
 [PropertyFieldFontPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldFontPicker)| Custom field to select a Font with a visual dropdown box and fonts preview  | ![PropertyFieldFontPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewFontPicker.png)
 [PropertyFieldFontSizePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldFontSizePicker)| Custom field to select a Font size with size preview as drop down  | ![PropertyFieldFontSizePicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewFontSizePicker.png)
