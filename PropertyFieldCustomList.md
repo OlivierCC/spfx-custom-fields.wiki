@@ -110,7 +110,26 @@ The field can have the following types :
 
 ## PropertyFieldCustomList returned result
 
+The PropertyFieldCustomList field returns an instance of an objects collection. These objects are formed as you define in the `fields` property. Imagine that you define a field collection as follow:
 
+```javascript
+fields: [
+{ title: 'News Title', required: true, type: CustomListFieldType.string },
+{ title: 'Sub title', required: true, type: CustomListFieldType.string },
+{ title: 'Link', required: false, type: CustomListFieldType.string, hidden: true },
+{ title: 'Order', required: true, type: CustomListFieldType.number },
+{ title: 'Active', required: false, type: CustomListFieldType.boolean },
+{ title: 'Start Date', required: false, type: CustomListFieldType.date, hidden: true },
+{ title: 'End Date', required: false, type: CustomListFieldType.date, hidden: true },
+{ title: 'Picture', required: false, type: CustomListFieldType.picture, hidden: true }
+]
+```
+
+The value of the field will be an instance of a collection as:
+
+```javascript
+[{"News Title":"Praesent finibus consectetur elit","Sub title":"Maecenas egestas nulla non ex consectetur, et porta quam bibendum. Donec maximus quis nulla","Link":"http://www.microsoft.com","Order":"2","Active":"true","Start Date":"Thu Sep 08 2016","End Date":"Thu Oct 20 2016","Picture":""},{"News Title":"Duis lobortis, augue eget auctor","Sub title":"Nullam sollicitudin elementum erat id commodo. Integer et vehicula diam","Link":"http://","Order":"1","Active":"true","Start Date":"Mon Sep 05 2016","End Date":"","Picture":""},{"News Title":"Nunc vel consectetur turpis","Sub title":" Ut nec diam a nisl mollis porta. Nam pharet","Link":"","Order":"3","Active":"","Start Date":"","End Date":"","Picture":""},{"News Title":"Duis posuere tempus neque","Sub title":"esque mollis arcu. Aenean leo ligula, ullamcorpe","Link":"","Order":"4","Active":"false","Start Date":"","End Date":"","Picture":""}]
+```
 
 ## Known limitations
 
