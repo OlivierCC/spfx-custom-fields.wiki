@@ -83,10 +83,10 @@ With the PropertyFieldCustomList you can define the following properties:
 * **value** (optional): Defines the selected value by default
 * **headerText** (mandatory): Defines the popin title 
 * **fields** (mandatory): Defines the fields of the list. Each field must have the following properties:
-** title
-** required
-** type
-** hidden
+1. title: Field's title
+2. required: Indicates if the field is mandatory in the forms
+3. type: Defines the field's type
+4. hidden: Indicates if the field appears in form, but not in the list view
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
 ### Known limitations
