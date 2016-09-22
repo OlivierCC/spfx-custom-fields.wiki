@@ -82,7 +82,11 @@ With the PropertyFieldCustomList you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
 * **value** (optional): Defines the selected value by default
 * **headerText** (mandatory): Defines the popin title 
-* **fields** (mandatory): Defines the fields of the list
+* **fields** (mandatory): Defines the fields of the list. Each field must have the following properties:
+** title
+** required
+** type
+** hidden
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
 ### Known limitations
