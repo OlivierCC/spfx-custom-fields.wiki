@@ -76,7 +76,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
     };
 ```
 
-### About the PropertyFieldCustomList properties
+## About the PropertyFieldCustomList properties
 
 With the PropertyFieldCustomList you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
@@ -91,7 +91,25 @@ Each field must have the following properties:
 * **type**: Defines the field's type (see bellow the available types list)
 * **hidden**: Indicates if the field appears in form, but not in the list view
 
-### Known limitations
+The field can have the following types :
+* `CustomListFieldType.string`: Classical textbox
+* `CustomListFieldType.number`: Classical textbox with only numbers (HTML5)
+* `CustomListFieldType.boolean`: Classical yes or no radio button
+* `CustomListFieldType.date`: Date Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDatePicker)
+* `CustomListFieldType.datetime`: Date Time Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDateTimePicker)
+* `CustomListFieldType.font`: Classical textbox
+* `CustomListFieldType.fontSize`: Classical textbox
+* `CustomListFieldType.icon`: Classical textbox
+* `CustomListFieldType.password`: Classical textbox
+* `CustomListFieldType.color`: Classical textbox
+* `CustomListFieldType.users`: Classical textbox
+* `CustomListFieldType.list`: Classical textbox
+* `CustomListFieldType.picture`: Classical textbox
+* `CustomListFieldType.document`: Classical textbox
+* `CustomListFieldType.folder`: Classical textbox
+* `CustomListFieldType.users`: Classical textbox
+
+## Known limitations
 
 This custom field has the following limitations :
 * In Non-Reactive mode, the 'Apply' button of the web part properties is not automatically enabled when you're selecting a new value
