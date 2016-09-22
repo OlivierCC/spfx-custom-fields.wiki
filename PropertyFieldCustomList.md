@@ -97,17 +97,16 @@ The field can have the following types :
 * `CustomListFieldType.boolean`: Classical yes or no radio button
 * `CustomListFieldType.date`: Date Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDatePicker)
 * `CustomListFieldType.datetime`: Date Time Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDateTimePicker)
-* `CustomListFieldType.font`: Classical textbox
-* `CustomListFieldType.fontSize`: Classical textbox
-* `CustomListFieldType.icon`: Classical textbox
-* `CustomListFieldType.password`: Classical textbox
-* `CustomListFieldType.color`: Classical textbox
-* `CustomListFieldType.users`: Classical textbox
-* `CustomListFieldType.list`: Classical textbox
-* `CustomListFieldType.picture`: Classical textbox
-* `CustomListFieldType.document`: Classical textbox
-* `CustomListFieldType.folder`: Classical textbox
-* `CustomListFieldType.users`: Classical textbox
+* `CustomListFieldType.font`: Font Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldFontPicker)
+* `CustomListFieldType.fontSize`: Font Size Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldFontSizePicker)
+* `CustomListFieldType.icon`: Icon Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldIconPicker)
+* `CustomListFieldType.password`: Password Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPassword)
+* `CustomListFieldType.color`: Color Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldColorPicker)
+* `CustomListFieldType.users`: People Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPeoplePicker)
+* `CustomListFieldType.list`: SharePoint List Picker (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPListPicker)
+* `CustomListFieldType.picture`: SharePoint Picture (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPicturePicker)
+* `CustomListFieldType.document`: SharePoint Document (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDocumentPicker)
+* `CustomListFieldType.folder`: SharePoint Folder (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPFolderPicker)
 
 ## Known limitations
 
