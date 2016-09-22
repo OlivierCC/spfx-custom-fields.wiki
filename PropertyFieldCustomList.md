@@ -1,4 +1,4 @@
-This sample shows how to include a Password custom field in your client side web part for SPFx:
+This sample shows how to include a custom list of items picker in your client side web part for SPFx. With this field, you can ask to the user to select a list of data based on fields on different types as string, number, boolean, font, image, etc. All the data of this list are stored as Web Part property as a collection of objects based on the defined fields.
 
 ![PropertyFieldCustomList](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldCustomList.gif)
 
@@ -80,7 +80,9 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
 
 With the PropertyFieldCustomList you can define the following properties:
 * **label** (mandatory): Defines the label displayed on top of the Password control
-* **initialValue** (optional): Defines the selected password by default
+* **value** (optional): Defines the selected value by default
+* **headerText** (mandatory): Defines the popin title 
+* **fields** (mandatory): Defines the fields of the list
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
 ### Known limitations
