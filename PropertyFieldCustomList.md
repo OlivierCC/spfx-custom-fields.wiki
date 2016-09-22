@@ -108,6 +108,10 @@ The field can have the following types :
 * `CustomListFieldType.document`: SharePoint Document (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldDocumentPicker)
 * `CustomListFieldType.folder`: SharePoint Folder (https://github.com/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPFolderPicker)
 
+## PropertyFieldCustomList returned result
+
+
+
 ## Known limitations
 
 This custom field has the following limitations :
