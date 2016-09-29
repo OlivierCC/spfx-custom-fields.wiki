@@ -68,7 +68,10 @@ With the PropertyFieldSPListQuery you can define the following properties:
 * **includeHidden** (optional): Defines if you want be able to select hidden lists or not
 * **baseTemplate** (optional): Defines the type of list to select (for example to filter only on document libraries, picture librairies, etc.). You must enter the kind number, for example 109 for picture libs. You can find a complete list of BaseTemplates here : https://msdn.microsoft.com/fr-fr/library/microsoft.sharepoint.splisttemplatetype.aspx
 * **orderBy** (optional): Defines how to sort the list. The value can be PropertyFieldSPListQueryOrderBy.Title or PropertyFieldSPListQueryOrderBy.Id
-
+* **showOrderBy** (optional): Defines if the fields "Order by" and "Arranged" are displayed or not
+* **showMax** (optional): Defines if the max slider is displayed or not
+* **showFilters** (optional): Defines if the add filters button is available or not
+* **max** (optional): Defines the max value of the slider
 * **context** (mandatory): Defines the webpart context, you should use this.context
 * **onPropertyChange** (mandatory): Sets the function of the WP to raise when the property's value changed. You must map with the onPropertyChange method of your web part object
 
