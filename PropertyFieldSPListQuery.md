@@ -2,6 +2,11 @@ This sample shows how to include a SharePoint List Query custom field in your cl
 
 ![PropertyFieldSPListQuery](/OlivierCC/spfx-custom-fields/raw/master/assets/PropertyFieldSPListQuery.gif)
 
+This field returns REST Query as for example:
+```javascript
+https://contoso.sharepoint.com/sites/devcenter/_api/lists(guid'b6e45094-3bf6-4453-9e90-56dddd1a2f61')/items?$orderBy=Created%20asc&$top=20&$filters=FileSizeDisplay%20Lt%20'1000'
+```
+
 ## How to use this custom field in your project
 
 To use this custom field in your solution, follow these steps :
