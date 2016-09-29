@@ -2,10 +2,10 @@
 
 > Note: The SharePoint Framework is currently in preview and is subject to change. SharePoint Framework client-side web parts are not currently supported for use in production enviornments.
 
-This example is a kit of **18 + components** to customize SPFx web parts custom fields, to make the **optimal experience to edit your Web parts**.
+This example is a kit of **19+ components** to customize SPFx web parts custom fields, to make the **optimal experience to edit your Web parts**.
 
 These samples show how to implement custom fields with the new SharePoint Framework (SPFx). These samples
-include an implementation of **PropertyFieldDatePicker**, **PropertyFieldDateTimePicker**, **PropertyFieldPicturePicker**, **PropertyFieldDocumentPicker**,**PropertyFieldPeoplePicker**, **PropertyFieldColorPicker**, **PropertyFieldFontPicker**, **PropertyFieldFontSizePicker**, **PropertyFieldIconPicker**, **PropertyFieldDisplayMode**,  **PropertyFieldCustomList**, **PropertyFieldSPListPicker**, **PropertyFieldSPListMultiplePicker**, **PropertyFieldSPFolderPicker**, **PropertyFieldPhoneNumber**, **PropertyFieldMaskedInput**, **PropertyFieldMapPicker** controls, based on the Office UI Fabric framework and React. You can use these custom fields to your own client side web parts. 
+include an implementation of **PropertyFieldDatePicker**, **PropertyFieldDateTimePicker**, **PropertyFieldPicturePicker**, **PropertyFieldDocumentPicker**,**PropertyFieldPeoplePicker**, **PropertyFieldColorPicker**, **PropertyFieldFontPicker**, **PropertyFieldFontSizePicker**, **PropertyFieldIconPicker**, **PropertyFieldDisplayMode**,  **PropertyFieldCustomList**, **PropertyFieldSPListPicker**, **PropertyFieldSPListMultiplePicker**, **PropertyFieldSPListQuery**, **PropertyFieldSPFolderPicker**, **PropertyFieldPhoneNumber**, **PropertyFieldMaskedInput**, **PropertyFieldMapPicker** controls, based on the Office UI Fabric framework and React. You can use these custom fields to your own client side web parts. 
 
 # Overview
 
@@ -31,6 +31,7 @@ Custom Field | Description |  Overview
 [PropertyFieldCustomList](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldCustomList)| Custom field to select a collection of data with forms as an object property of your web part | ![PropertyFieldCustomList](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewCustomList.png)
 [PropertyFieldSPListPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPListPicker)| Custom field to select a list from the current SharePoint web site.   | ![PropertyFieldSPListPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewSPListPicker.png)
 [PropertyFieldSPListMultiplePicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPListMultiplePicker)| Custom field to select multiple lists from the current SharePoint web site.   | ![PropertyFieldSPListPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewSPListMultiplePicker.png)
+[PropertyFieldSPListQuery](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPListQuery)| Custom field to query parameters and to get a REST web url to get items.  | ![PropertyFieldSPListQuery](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewSPListQuery.png)
 [PropertyFieldSPFolderPicker](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldSPFolderPicker)|  Custom field to select a folder from the current SharePoint web site.  | ![PropertyFieldSPFolderPicker](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewSPFolderPicker.png)
 [PropertyFieldPassword](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPassword)|  Custom field to select a password.  | ![PropertyFieldPassword](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewPassword.png)
 [PropertyFieldPhoneNumber](/OlivierCC/spfx-custom-fields/wiki/PropertyFieldPhoneNumber)|  Custom field to select a phone number with a masked control based on phone numbers international formats. | ![PropertyFieldPhoneNumber](/OlivierCC/spfx-custom-fields/raw/master/assets/OverviewPhoneNumber.png)
