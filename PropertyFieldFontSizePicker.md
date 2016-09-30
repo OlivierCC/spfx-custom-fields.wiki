@@ -43,7 +43,7 @@ protected get propertyPaneSettings(): IPropertyPaneSettings {
                   label: strings.FontFieldLabel,
                   usePixels: true,
                   preview: true,
-                  initialValue: this.properties.font,
+                  initialValue: this.properties.fontSize,
                   onPropertyChange: this.onPropertyChange
                 }),
               ]
