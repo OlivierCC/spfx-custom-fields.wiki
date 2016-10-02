@@ -1,3 +1,3 @@
 # THIS PROJECT HAS BEEN MOVED
 
-https://github.com/OlivierCC/sp-client-custom-fields/
+**Sorry this project has been moved to another repository: https://github.com/OlivierCC/sp-client-custom-fields/**
